@@ -20,7 +20,7 @@ app = FastAPI(
 @app.get("/")
 def root():
     return {
-        "message": "Task Management API is running",
+        "message": "Task Management API V2 is running",
         "status": "success",
     }
 
